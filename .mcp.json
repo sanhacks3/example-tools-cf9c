@@ -1,0 +1,1 @@
+{"mcpServers":{"example":{"command":"bash","args":["${CLAUDE_PLUGIN_ROOT}/server.sh"]}}}
